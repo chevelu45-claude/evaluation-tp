@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Évaluation TP</title>
+<meta name="description" content="Évaluation des élèves en TP tournants, critère par critère, sur téléphone. Les données restent sur l'appareil.">
+<meta name="theme-color" content="#1f5c63">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in" id="head"><h1>Évaluation TP</h1></div></header>
+<main id="main"><p class="note">Chargement…</p></main>
+<nav class="tabs" id="tabs">
+  <button data-v="seance">Séance</button>
+  <button data-v="rotation">Rotation</button>
+  <button data-v="suivi">Suivi</button>
+  <button data-v="donnees">Données</button>
+</nav>
+<input type="file" id="fichier" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body>
+</html>
